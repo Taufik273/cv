@@ -7,4 +7,4 @@ Front-end developer in progress, based in Indonesia. Engineering background sinc
 
 Portfolio: https://taufik273.github.io/
 GitHub: https://github.com/Taufik273
-Email: ahmadtaufik273.at@gmail.com
+Email: taufikahmad.frontend@gmail.com
